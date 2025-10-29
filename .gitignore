@@ -1,0 +1,43 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Composer vendor directory
+/vendor/
+
+# Node modules (if using any frontend tooling)
+node_modules/
+
+# Environment files
+.env
+.env.*.local
+
+# Sensitive config files
+config.php
+db.php
+database.php
+settings.php
+
+# IDE and editor folders/files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+*.bak
+
+# Uploaded files (optional — depends on app)
+uploads/
+files/
+storage/
+
+# PHPUnit files
+/.phpunit.cache/
+/coverage/
+
+# OS trash
+.Trashes
